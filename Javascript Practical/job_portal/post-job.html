@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post Job - Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>JobPortal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="post-job.html">Post Job</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <section class="post-job-section">
+    <h2>Post a Job</h2>
+    <form id="postJobForm">
+      <input type="text" id="jobTitle" placeholder="Job Title" required>
+      <input type="text" id="jobCompany" placeholder="Company Name" required>
+      <input type="text" id="jobLocation" placeholder="Location" required>
+      <input type="text" id="jobSalary" placeholder="Salary (optional)">
+      <textarea id="jobDescription" placeholder="Job Description" required></textarea>
+      <button type="submit">Post Job</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2025 JobPortal. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

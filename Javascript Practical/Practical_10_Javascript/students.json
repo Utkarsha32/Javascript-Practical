@@ -1,0 +1,8 @@
+[
+    { "id": 1, "name": "Alice Johnson", "course": "Mathematics", "grade": "A" },
+    { "id": 2, "name": "Brian Smith", "course": "Physics", "grade": "B+" },
+    { "id": 3, "name": "Catherine Lee", "course": "Chemistry", "grade": "A-" },
+    { "id": 4, "name": "Daniel Carter", "course": "Computer Science", "grade": "A+" },
+    { "id": 5, "name": "Ella Williams", "course": "History", "grade": "B" }
+  ]
+  

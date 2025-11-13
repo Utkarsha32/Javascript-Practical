@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>JobPortal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="post-job.html">Post Job</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <section class="search-section">
+    <h2>Find Your Dream Job</h2>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Job title, keywords, or company">
+      <button onclick="searchJobs()">Search</button>
+    </div>
+  </section>
+
+  <section class="jobs-section">
+    <h2>Latest Jobs</h2>
+    <div class="jobs-container" id="jobsContainer">
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 JobPortal. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    if(typeof displayJobs === 'function' && typeof jobs !== 'undefined'){
+      displayJobs(jobs.slice(0,12));
+    }
+  </script>
+</body>
+</html>

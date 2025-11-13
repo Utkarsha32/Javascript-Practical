@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Grade Calculator</title>
+  <style>
+    button {
+      background-color: #008CBA; 
+      color: white;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #007B9E; 
+    }
+  </style>
+</head>
+<body>
+  <h2>Enter Marks to Get Grade</h2>
+  <input type="text" id="marksInput" placeholder="Enter your marks" /> 
+  <br>
+  <br>
+  <button onclick="getGrade()">Check Grade</button>
+
+  <p id="result"></p>
+
+  <script>
+    function getGrade() {
+      let marks = parseInt(document.getElementById("marksInput").value);
+      let grade = "";
+
+      if (marks >= 50 && marks <= 65) {
+        grade = "Grade: C";
+      } else if (marks >= 66 && marks <= 80) {
+        grade = "Grade: B";
+      } else if (marks >= 81 && marks <= 90) {
+        grade = "Grade: A";
+      } else if (marks > 90 && marks <= 100) {
+        grade = "Grade: A+";
+      } else if (marks >= 0 && marks < 50) {
+        grade = "Grade: F (Fail)";
+      } else {
+        grade = "Invalid input. Please enter marks between 0 and 100.";
+      }
+
+      document.getElementById("result").textContent = grade;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vowel Counter</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 50px 15px;
+      min-height: 100vh;
+      margin: 0;
+      color: #333;
+      user-select: none;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow:
+        0 8px 20px rgba(102, 166, 255, 0.3),
+        0 4px 10px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+      user-select: text;
+    }
+
+    h2 {
+      font-weight: 700;
+      margin-bottom: 25px;
+      font-size: 2.2rem;
+      color: #0046c3;
+      text-shadow: 0 1px 4px rgba(102, 166, 255, 0.5);
+    }
+
+    textarea {
+      width: 100%;
+      height: 180px;
+      padding: 15px 20px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      border: 3px solid #66a6ff;
+      border-radius: 12px;
+      outline: none;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+      resize: vertical;
+      box-shadow: inset 0 3px 6px rgba(102, 166, 255, 0.1);
+      color: #222;
+    }
+    textarea:focus {
+      border-color: #0046c3;
+      box-shadow: 0 0 8px #0046c3;
+      background-color: #f0f7ff;
+    }
+
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 15px 0;
+      font-size: 1.25rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0046c3, #66a6ff);
+      border: none;
+      border-radius: 12px;
+      color: white;
+      cursor: pointer;
+      box-shadow:
+        0 6px 12px rgba(0, 70, 195, 0.5),
+        0 2px 6px rgba(102, 166, 255, 0.8);
+      transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.15s ease;
+      user-select: none;
+    }
+    button:hover {
+      background: linear-gradient(135deg, #66a6ff, #0046c3);
+      box-shadow:
+        0 8px 18px rgba(0, 70, 195, 0.7),
+        0 3px 10px rgba(102, 166, 255, 0.9);
+      transform: translateY(-3px);
+    }
+    button:active {
+      transform: translateY(0);
+      box-shadow:
+        0 3px 8px rgba(0, 70, 195, 0.4),
+        0 1px 4px rgba(102, 166, 255, 0.6);
+    }
+
+    .result {
+      margin-top: 25px;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #0046c3;
+      min-height: 30px;
+      text-shadow: 0 1px 3px rgba(102, 166, 255, 0.5);
+      user-select: text;
+    }
+    
+    @media (max-width: 480px) {
+      .container {
+        padding: 25px 20px;
+      }
+      h2 {
+        font-size: 1.8rem;
+      }
+      textarea {
+        height: 140px;
+        font-size: 1rem;
+      }
+      button {
+        font-size: 1.1rem;
+        padding: 12px 0;
+      }
+      .result {
+        font-size: 1.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Vowel Counter</h2>
+    <textarea id="inputText" placeholder="Type or paste your paragraph here..."></textarea>
+    <button onclick="countVowels()">Count Vowels</button>
+    <div class="result" id="result"></div>
+  </div>
+
+  <script>
+    function countVowels() {
+      const text = document.getElementById('inputText').value;
+      const matches = text.match(/[aeiouAEIOU]/g);
+      const count = matches ? matches.length : 0;
+      document.getElementById('result').textContent = `Number of vowels: ${count}`;
+    }
+  </script>
+</body>
+</html>

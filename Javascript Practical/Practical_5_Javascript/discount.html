@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cart Total Calculator</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 500px;
+      margin: 30px auto;
+      padding: 10px;
+    }
+    h2 {
+      text-align: center;
+    }
+    .receipt {
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    .discount {
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>Cart Total Calculator</h2>
+  <div id="receipt" class="receipt"></div>
+
+
+  <script>
+    let cart = [
+      { id: 1, name: "Pen", price: 20, qty: 2, category: "stationery" },
+      { id: 2, name: "Mug", price: 150, qty: 1, category: "kitchen" },
+      { id: 3, name: "Notebook", price: 80, qty: 3, category: "stationery" }
+    ];
+
+
+    let itemTotals = cart.map(item => item.price * item.qty);
+
+
+    let discountedItemTotals = cart.map(item => {
+      let subtotal = item.price * item.qty;
+      if(item.qty >= 3)
+        subtotal = subtotal - (subtotal * 0.05);
+        return subtotal;
+    });
+
+
+    let stationeryItems = cart.filter(item => item.category === "stationery");
+    let stationeryTotal = stationeryItems.reduce((sum, item) => {
+      let subtotal = item.price * item.qty;
+      if(item.qty >= 3)
+        subtotal = subtotal - (subtotal * 0.05);  
+      return sum + subtotal;
+    }, 0);
+
+
+    let stationeryDiscount = 0;
+    if(stationeryTotal > 200)
+      stationeryDiscount = stationeryTotal * 0.10;
+
+
+    let subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+
+    let totalDiscountFromItems = subtotal - discountedItemTotals.reduce((a, b) => a + b, 0);
+
+
+    let finalTotal = subtotal - totalDiscountFromItems - stationeryDiscount;
+
+
+    let receiptDiv = document.getElementById('receipt');
+    let receiptHTML = "<strong>Receipt:</strong><br><br>";
+
+
+    cart.forEach(item => {
+      let lineTotal = item.price * item.qty;
+      if(item.qty >= 3) {
+        receiptHTML += `Item: ${item.name} (x${item.qty}) = ₹${lineTotal.toFixed(2)} <span class="discount">→ discount applied</span><br>`;
+      } else {
+        receiptHTML += `Item: ${item.name} (x${item.qty}) = ₹${lineTotal.toFixed(2)}<br>`;
+      }
+    });
+
+
+    receiptHTML += "<hr>";
+    receiptHTML += `Subtotal: ₹${subtotal.toFixed(2)}<br>`;
+    receiptHTML += `Item Discounts: ₹${totalDiscountFromItems.toFixed(2)}<br>`;
+    receiptHTML += `Stationery Discount: ₹${stationeryDiscount.toFixed(2)}<br>`;
+    receiptHTML += `<strong>Final Total: ₹${finalTotal.toFixed(2)}</strong>`;
+
+
+    receiptDiv.innerHTML = receiptHTML;
+  </script>
+</body>
+</html>
+
+

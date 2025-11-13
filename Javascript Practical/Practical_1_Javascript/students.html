@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #fafafa;
+        }
+        h2 {
+            text-align: center;
+            color: #e60000;
+        }
+
+        .student-list {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            background-color: #e60000;
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .student-row {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            background-color: #ffffff;
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .student-row:nth-child(even) {
+            background-color: #ffffff;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            text-decoration: none;
+            color: #fa211d;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h2>Student Details</h2>
+    <div class="student-list">
+        <div>Student ID</div>
+        <div>Full Name</div>
+        <div>Course</div>
+        <div>Email</div>
+        <div>Details</div>
+    </div>
+
+    <div class="student-row">
+        <div>1164</div>
+        <div>Utkarsha</div>
+        <div>Computer Science</div>
+        <div>Utkarsha@example.com</div>
+        <div><a href="resume1.html" button >Click</a></div>
+    </div>
+
+    <div class="student-row">
+        <div>1061</div>
+        <div>John</div>
+        <div>Information Technology</div>
+        <div>john@example.com</div>
+        <div><a href="resume2.html" button >Click</a></div>
+    </div>
+	
+    
+
+</body>
+</html>

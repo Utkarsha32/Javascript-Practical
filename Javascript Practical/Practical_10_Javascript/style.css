@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7fa; /* changed from #f6f6f6 to a light cyan */
+    color: #004d40; /* dark teal text color */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #00796b; /* dark teal button */
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #004d40; /* darker teal on hover */
+}
+
+.message {
+    margin: 20px 0;
+    font-style: italic;
+    color: #00695c; /* tealish message text */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #b2dfdb; /* soft teal border */
+}
+
+th {
+    background-color: #00796b; /* same as button color */
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #b2dfdb; /* soft teal for even rows */
+}

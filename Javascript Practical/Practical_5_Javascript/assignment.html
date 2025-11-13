@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Maximum and Minimum</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            padding: 20px;
+            color: #333;
+        }
+
+        h2, h3 {
+            color: #0066cc;
+        }
+
+        p {
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        #results {
+            background-color: #e6f2ff;
+            padding: 10px;
+            border: 1px solid #cce0ff;
+            border-radius: 5px;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+    <h2>Array Values</h2>
+    <p id="array"></p>
+
+    <h3>Results</h3>
+    <div id="results">
+        <p id="max"></p>
+        <p id="min"></p>
+    </div>
+
+    <script>
+
+        const arr = [45, 10, 3, 23, 67, 89, 5];
+
+        let max = arr[0];
+        let min = arr[0];
+
+        for (let x = 1; x < arr.length; x++) {
+            if (arr[x] > max)
+                max = arr[x];
+            if (arr[x] < min)
+                min = arr[x];
+        }
+
+        document.getElementById("array").innerHTML = "Given array: " + arr.join(", ");
+        document.getElementById("max").innerHTML = "Maximum number: " + max;
+        document.getElementById("min").innerHTML = "Minimum number: " + min;
+    </script>
+</body>
+</html>

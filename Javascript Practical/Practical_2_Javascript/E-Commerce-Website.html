@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-commerce</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="Cart_total.js"></script>
+</head>
+ <body>
+  <h1 align="center"> Aurae </h1>
+
+  <div class="main-cont">
+    <nav>
+      <ul class="nav-bar">
+        <li class="nav-items">
+            <a href="lipsticks.html">Lipsticks</a>
+        </li>
+        <li class="nav-items">
+            <a href="#">Blushes</a>
+        </li>
+        <li class="nav-items">
+            <a href="#">Eyeliners</a>
+        </li>
+
+    </nav>
+</div>
+
+  <div class="product">
+    <img src="http://assets.myntassets.com/v1/assets/images/2025/JULY/4/Te7aESUy_cf555a8227eb45c09b1beb468c288b98.jpg" alt="Online Image" height="300" width="300">
+    <div class="product-info">
+      <h2>Maybelline</h2>
+      <h3>New York Super Stay Vinyl Ink Liquid Lipstick 4.2 ml - Unafraid</h3>
+      <p class="description">
+        100% Original Products<br>
+        Pay on delivery might be available<br>
+        Easy 15 days exchanges<br>
+        This item is only exchangeable for the same or a different size, if available, and cannot be returned
+      </p>
+      <p>Price: ₹800</p>
+      <button onclick="addToCart('Maybelline', 800)">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://images-static.nykaa.com/media/catalog/product/c/8/c81933871748992365_1.jpg" alt="Online Image" width="300">
+    <div class="product-info">
+        <h2>Milani Amore Matte Lip Crème - 15 Gorgeous</h2>
+        <p class="discription">
+            Elevate your lip game with Milani's Amore Matte Lip Creme, featuring a revolutionary liquid-to-matte<br>
+            formula for intense,non-stick color that lasts up to 16 hours.The double-sided, flexible velvet applicator<br>
+            hugs the contours of lips, working to lock in bold, opaque color; it ensures precise application, creating<br>
+            a transfer-resistant kiss-me-matte finish.For a vibrant pop, opt for these liquid lipsticks that blend bold<br>
+            color, comfort, and long-lasting hydration. Its creamy formula, complete with a built-in primer, delivers a<br>
+            luxurious full-matte finish.With 12 shades enriched with shea butter and soybean oil, experience fresh,<br> 
+            confidentlips in a single swipe.
+        </p>
+        <p>Price: ₹1200</p>
+        <button onclick="addToCart('Milani Amore Matte Lip Crème', 1200)">Add to Cart</button>  
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQqioCI9xKzNCzxMjMUc_2wB_DPAtSVb_Roy2bUPwMmUo-j2aDNWmbFyRkqdFCmw4XtFJpB_gX7z1SciHmIfc9kkox_S1aAMicJaAcdhzOIvVys1vP4wro9Gw" alt="Online Image" height="300"width="200">
+    <div class="product-info">
+        <h2>Rare Beauty Soft Pinch Liquid Blush</h2>
+        <p class="discription">
+          A weightless liquid blush that delivers high-impact color with just one dot. Blends seamlessly for a pinch-perfect <br>
+          flush that lasts up to 12 hours.
+        </p>
+        <p>Price: ₹3,200</p>
+        <button onclick="addToCart('Rare Beauty Soft Pinch Liquid Blush', 3200)">Add to Cart</button>  
+    </div>
+  </div>
+  <div class="cart">
+    <h2>MY CART</h2>
+    <ul id="cart-items"></ul>
+    <p><strong>Total: ₹<span id="total">0</span></strong></p>
+  </div>
+
+</body>
+</html>

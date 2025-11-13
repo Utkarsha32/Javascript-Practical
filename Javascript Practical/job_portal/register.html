@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>JobPortal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="post-job.html">Post Job</a>
+      <a href="jobs.html">Jobs</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+      <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+    </nav>
+  </header>
+
+  <section class="form-section">
+    <h2>Register</h2>
+    <form onsubmit="registerUser(event)">
+      <input type="text" id="registerName" placeholder="Full Name" required>
+      <input type="email" id="registerEmail" placeholder="Email" required>
+      <input type="password" id="registerPassword" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,507 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, #6a0dad, #00bfa6);
+  color: white;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 28px;
+  letter-spacing: 1px;
+  flex: 1;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: width 0.3s;
+  margin-top: 5px;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.search-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(120deg, #e0f0ff, #f9fbff);
+  position: relative;
+  overflow: hidden;
+}
+
+.search-section::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -100px;
+  width: 200px;
+  height: 200px;
+  background: rgba(0, 191, 166, 0.15);
+  border-radius: 50%;
+  filter: blur(40px);
+}
+
+.search-section h2 {
+  font-size: 2.2em;
+  color: #4b0082;
+  margin-bottom: 25px;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-bar input {
+  padding: 12px 15px;
+  width: 60%;
+  max-width: 500px;
+  border: 2px solid #cfe0f5;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #6a0dad;
+  outline: none;
+  box-shadow: 0 0 5px rgba(106, 13, 173, 0.3);
+}
+
+.search-bar button {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #6a0dad, #00bfa6);
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.search-bar button:hover {
+  background: linear-gradient(135deg, #4b0082, #009977);
+  transform: scale(1.05);
+}
+
+.jobs-section {
+  padding: 60px 60px 80px;
+}
+
+.jobs-section h2 {
+  font-size: 2em;
+  color: #4b0082;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.jobs-section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #00bfa6;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.jobs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.job-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-top: 4px solid transparent;
+}
+
+.job-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border-top: 4px solid #00bfa6;
+}
+
+.job-card h3 {
+  color: #6a0dad;
+  margin-bottom: 8px;
+}
+
+.job-card p {
+  margin: 6px 0;
+}
+
+.job-card button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #28a745, #38d96f);
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.job-card button:hover {
+  background: linear-gradient(135deg, #1f8a39, #2cc75a);
+  transform: scale(1.05);
+}
+
+.form-section {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.form-section h2 {
+  color: #4b0082;
+  margin-bottom: 25px;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-section input {
+  padding: 12px;
+  border: 1px solid #cfe0f5;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.form-section input:focus {
+  border-color: #6a0dad;
+  outline: none;
+  box-shadow: 0 0 5px rgba(106, 13, 173, 0.3);
+}
+
+.form-section button {
+  padding: 12px;
+  background: linear-gradient(135deg, #6a0dad, #00bfa6);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.form-section button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #4b0082, #009977);
+}
+
+.form-section p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.form-section a {
+  color: #6a0dad;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer {
+  background: #4b0082;
+  color: #dbe8ff;
+  text-align: center;
+  padding: 25px;
+  font-size: 15px;
+  margin-top: 50px;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  nav {
+    margin-top: 10px;
+    justify-content: center;
+  }
+
+  .search-bar {
+    flex-direction: column;
+  }
+
+  .search-bar input {
+    width: 90%;
+  }
+
+  .search-bar button {
+    width: 50%;
+  }
+
+  .jobs-section {
+    padding: 40px 20px;
+  }
+
+  .form-section {
+    margin: 50px 20px;
+    padding: 30px;
+  }
+}
+
+body.dark-mode {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+body.dark-mode header {
+  background: linear-gradient(135deg, #333, #555);
+  color: #fff;
+}
+
+body.dark-mode nav a {
+  color: #fff;
+}
+
+body.dark-mode .search-section {
+  background: linear-gradient(120deg, #1c1c1c, #242424);
+}
+
+body.dark-mode .search-section h2 {
+  color: #00bfa6;
+}
+
+body.dark-mode .job-card {
+  background: #1e1e1e;
+  color: #ddd;
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .form-section {
+  background: #1e1e1e;
+  color: #ddd;
+}
+
+body.dark-mode footer {
+  background: #222;
+  color: #bbb;
+}
+
+.theme-toggle {
+  background: none;
+  border: 2px solid #fff;
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .theme-toggle {
+  border-color: #00bfa6;
+  color: #00bfa6;
+}
+
+.post-job-section {
+  max-width: 700px;
+  margin: 80px auto;
+  background: white;
+  padding: 40px 50px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.post-job-section h2 {
+  color: #4b0082;
+  font-size: 2em;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.post-job-section h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: #00bfa6;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+#postJobForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+#postJobForm input,
+#postJobForm textarea {
+  padding: 12px 15px;
+  border: 1.5px solid #cfe0f5;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.3s ease;
+  resize: none;
+}
+
+#postJobForm input:focus,
+#postJobForm textarea:focus {
+  border-color: #6a0dad;
+  outline: none;
+  box-shadow: 0 0 6px rgba(106, 13, 173, 0.25);
+}
+
+#postJobForm textarea {
+  min-height: 150px;
+}
+
+#postJobForm button {
+  background: linear-gradient(135deg, #6a0dad, #00bfa6);
+  color: white;
+  font-size: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+#postJobForm button:hover {
+  background: linear-gradient(135deg, #4b0082, #009977);
+  transform: scale(1.05);
+}
+
+body.dark-mode .post-job-section {
+  background: #1e1e1e;
+  color: #ddd;
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode #postJobForm input,
+body.dark-mode #postJobForm textarea {
+  background: #2a2a2a;
+  color: #ddd;
+  border: 1.5px solid #444;
+}
+
+body.dark-mode #postJobForm input:focus,
+body.dark-mode #postJobForm textarea:focus {
+  border-color: #00bfa6;
+  box-shadow: 0 0 6px rgba(0, 191, 166, 0.25);
+}
+
+body.dark-mode #postJobForm button {
+  background: linear-gradient(135deg, #00bfa6, #6a0dad);
+}
+
+body.dark-mode #postJobForm button:hover {
+  background: linear-gradient(135deg, #009977, #4b0082);
+}
+
+@media (max-width: 768px) {
+  .post-job-section {
+    margin: 50px 20px;
+    padding: 30px 25px;
+  }
+
+  #postJobForm input,
+  #postJobForm textarea {
+    font-size: 15px;
+  }
+}
+
+.success-message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #28a745, #38d96f);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: slideIn 0.5s ease forwards;
+  z-index: 2000;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideOut {
+  to {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+.success-message.hide {
+  animation: slideOut 0.4s ease forwards;
+}
+
+body.dark-mode .success-message {
+  background: linear-gradient(135deg, #00bfa6, #4b0082);
+  color: #f1f1f1;
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.05);
+}

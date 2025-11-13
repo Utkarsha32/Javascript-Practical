@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e1;
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    max-width: 600px;
+    margin: 50px auto;
+    text-align: center;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+  
+  th {
+    background-color: #ffb300;
+    color: white;
+  }
+  
+  tr.active {
+    background-color: #ffe082;
+    font-weight: bold;
+  }
+  
+  tr:nth-child(even):not(.active) {
+    background-color: #fff3e0;
+  }
+  
+  #countdown {
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  

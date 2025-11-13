@@ -1,0 +1,43 @@
+/* Default light theme */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #222;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .container {
+    text-align: center;
+    padding: 50px;
+  }
+  
+  button {
+    background-color: #008cff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    opacity: 0.8;
+  }
+  
+  /* Dark theme */
+  body.dark {
+    background-color: #222;
+    color: #f0f0f0;
+  }
+  
+  .session-box {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    display: inline-block;
+    margin-top: 30px;
+  }
+  

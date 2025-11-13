@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Palindrome Number Checker</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 10px;
+      text-align: center;
+      background-color:beige;
+    }
+    input, button {
+      padding: 6px 10px;
+      font-size: 16px;
+      margin: 5px 0;
+      color: rgb(0, 0, 0);
+    }
+    #result {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>Check if a Number is a Palindrome</h2>
+  <input type="number" id="numInput" placeholder="Enter a number" />
+  <button onclick="checkPalindrome()">Check</button>
+  <p id="result"></p>
+
+  <script>
+    function reverseNumber(num) {
+      let reversed = 0;
+      while (num > 0) {
+        let digit = num % 10;
+        reversed = reversed * 10 + digit;
+        num = Math.floor(num / 10);
+      }
+      return reversed;
+    }
+
+    const isPalindrome = function(num) {
+      return num === reverseNumber(num);
+    };
+
+    const displayResult = (message) => {
+      document.getElementById("result").textContent = message;
+    };
+
+    function checkPalindrome() {
+      let num = parseInt(document.getElementById("numInput").value);
+
+      function createMessage() {
+        if (isPalindrome(num)) {
+          return `${num} is a Palindrome.`;
+        } else {
+          return `${num} is NOT a Palindrome.`;
+        }
+      }
+
+      let message = createMessage();
+      displayResult(message);
+    }
+  </script>
+</body>
+</html>
